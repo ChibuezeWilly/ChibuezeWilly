@@ -9,7 +9,7 @@ Cotonou, Benin (GMT+1) · **Open to remote opportunities**
 
 [GitHub](https://github.com/ChibuezeWilly) 
 
-[View my resume](https://drive.google.com/file/d/1VVASCtEypkQHQ00yaGEr1Nes192mTTSo/view?usp=sharing)
+[View my resume](https://drive.google.com/file/d/1PziBdDAPc5u4p_SpgKzOaJu3AlRLLfo7/view?usp=sharing)
 
 ---
 
