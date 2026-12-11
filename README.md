@@ -1,7 +1,10 @@
 # Chibueze Williams Obodo
 
-### AI Systems Engineer · LLMs, RAG & Agents · Full-Stack Product Engineering
+### Full-Stack AI Systems Engineer · LLMs, RAG & Agents · Full-Stack Product Engineering
 
+Full-Stack AI Systems Engineer experienced in building and growing products, including one that reached 10k+ users in 2 months.
+Built applications used by 2,000+ customers and AI support systems handling 100+ tickets daily. Explored AI agents
+across fintech, business automation, customer support, and voice AI.
 I build and ship AI-powered products that automate complex workflows and solve real business problems. My work spans LLM applications, agent orchestration, retrieval systems and backend engineering through to user-facing interfaces, deployment and production reliability.
 
 Cotonou, Benin (GMT+1) · **Open to remote opportunities**  
@@ -10,6 +13,8 @@ Cotonou, Benin (GMT+1) · **Open to remote opportunities**
 [GitHub](https://github.com/ChibuezeWilly) 
 
 [View my resume](https://drive.google.com/file/d/1PziBdDAPc5u4p_SpgKzOaJu3AlRLLfo7/view?usp=sharing)
+
+[My portfolio](https://williams-chibueze.vercel.app)
 
 ---
 
